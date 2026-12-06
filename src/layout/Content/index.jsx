@@ -4,6 +4,7 @@ import PostsPage from "../../pages/Posts";
 import CommentsPage from "../../pages/Comments";
 import TasksPage from "../../pages/Tasks";
 import GalleryPage from "../../pages/Gallery";
+import { Navigate } from "react-router";
 
 const Content = () => {
     return (
@@ -15,6 +16,7 @@ const Content = () => {
                     <Route path="/comments" element={<CommentsPage/>} />
                     <Route path="/tasks" element={<TasksPage/>} />
                     <Route path="/gallery" element={<GalleryPage/>} />
+                    <Route path="" element={< Navigate to="/users"/>} />
                 </Routes>
             </div>
         </div>
