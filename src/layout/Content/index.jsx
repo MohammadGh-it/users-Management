@@ -8,7 +8,7 @@ import { Navigate } from "react-router";
 
 const Content = () => {
     return (
-        <div className=" bg-green-200  dark:bg-gray-700 fixed top-0 left-0 h-screen w-full pr-64 pt-16">
+        <div className=" bg-gray-100  dark:bg-gray-700 fixed top-0 left-0 h-screen w-full pr-64 pt-16">
             <div className="p-4 h-full w-full ">
                 <Routes>
                     <Route path="/users" element={<UsersPage/>} />
@@ -16,7 +16,7 @@ const Content = () => {
                     <Route path="/comments" element={<CommentsPage/>} />
                     <Route path="/tasks" element={<TasksPage/>} />
                     <Route path="/gallery" element={<GalleryPage/>} />
-                    <Route path="" element={< Navigate to="/users"/>} />
+                    <Route path="/" element={< Navigate to="/users"/>} />
                 </Routes>
             </div>
         </div>
