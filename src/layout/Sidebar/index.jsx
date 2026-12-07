@@ -14,7 +14,7 @@ const Sidebar = () => {
                 </div>
             </div>
             {/* buttom coontent */}
-            <div className="flex flex-col gap-4 dark:bg-gray-900 flex-1 p-4 bg-blue-200 rounded-b-lg ">
+            <div className="flex flex-col gap-4 dark:bg-gray-900 flex-1 p-4 bg-blue-200  ">
                 <ul className="text-black">
                     <SidebarItem to="/users">کاربران</SidebarItem>
                     <SidebarItem to="/posts">پست ها</SidebarItem>
