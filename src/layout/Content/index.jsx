@@ -8,8 +8,8 @@ import { Navigate } from "react-router";
 
 const Content = () => {
     return (
-        <div className=" bg-green-200 fixed top-0 left-0 h-screen w-full pr-64 pt-16">
-            <div className="p-4 h-full w-full">
+        <div className=" bg-green-200  dark:bg-gray-700 fixed top-0 left-0 h-screen w-full pr-64 pt-16">
+            <div className="p-4 h-full w-full ">
                 <Routes>
                     <Route path="/users" element={<UsersPage/>} />
                     <Route path="/posts" element={<PostsPage/>} />
